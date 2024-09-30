@@ -1,0 +1,1 @@
+GummyChat. Pls no steal code. read liscence or i murder you. ty :3
